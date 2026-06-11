@@ -14,7 +14,7 @@ class UserSeeder extends Seeder
             'name' => 'System Administrator',
             'email' => 'admin@example.com',
             'password' => Hash::make('password'),
-            'role_id' => 1,
+            // 'role_id' => 1,
             'status' => 'active',
         ]);
 
@@ -22,7 +22,7 @@ class UserSeeder extends Seeder
             'name' => 'Warehouse User',
             'email' => 'warehouse@example.com',
             'password' => Hash::make('password'),
-            'role_id' => 3,
+            // 'role_id' => 3,
             'status' => 'active',
         ]);
 
@@ -30,7 +30,7 @@ class UserSeeder extends Seeder
             'name' => 'Sales User',
             'email' => 'sales@example.com',
             'password' => Hash::make('password'),
-            'role_id' => 5,
+            // 'role_id' => 5,
             'status' => 'active',
         ]);
     }

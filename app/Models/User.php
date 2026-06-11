@@ -57,10 +57,10 @@ class User extends Authenticatable
     {
         return $this->belongsTo(Role::class);
     }
-    public function auditLogs(): HasMany
-    {
-        return $this->hasMany(AuditLog::class);
-    }
+    // public function auditLogs(): HasMany
+    // {
+    //     return $this->hasMany(AuditLog::class);
+    // }
 
     public function inventoryTransactions(): HasMany
     {

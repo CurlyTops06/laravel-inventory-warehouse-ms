@@ -1,5 +1,5 @@
 import { Link } from '@inertiajs/react';
-import { BookOpen, FolderGit2, LayoutGrid, User2 } from 'lucide-react';
+import { BookOpen, FolderGit2, LayoutGrid, User, User2 } from 'lucide-react';
 import AppLogo from '@/components/app-logo';
 import { NavFooter } from '@/components/nav-footer';
 import { NavMain } from '@/components/nav-main';
@@ -16,6 +16,7 @@ import {
 import { dashboard } from '@/routes';
 import type { NavItem } from '@/types';
 import roles from '@/routes/roles';
+import users from '@/routes/users';
 
 const mainNavItems: NavItem[] = [
     {
@@ -27,6 +28,11 @@ const mainNavItems: NavItem[] = [
         title: 'Roles',
         href: roles.index(),
         icon: User2,
+    },
+    {
+        title: 'Users',
+        href: users.index(),
+        icon: User,
     },
 ];
 

@@ -18,10 +18,10 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             // Foreign key linking to the roles table
-            $table->foreignId('role_id')
-                ->constrained('roles')
-                ->onUpdate('cascade')
-                ->onDelete('restrict');
+            // $table->foreignId('role_id')
+            //     ->constrained('roles')
+            //     ->onUpdate('cascade')
+            //     ->onDelete('restrict');
             // Status column (e.g., active, inactive, suspended)
             $table->string('status', 20)->default('active');
             $table->rememberToken();
